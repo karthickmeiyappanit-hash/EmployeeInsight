@@ -1,0 +1,3 @@
+**/bin/
+**/obj/
+/RagApi/appsettings.Development.json
